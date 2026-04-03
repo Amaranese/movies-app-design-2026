@@ -1,0 +1,100 @@
+@use './variables.scss' as *;
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+*:focus {
+  outline: 2px solid $color-primary;
+  outline-offset: 2px;
+}
+
+*:focus:not(:focus-visible) {
+  outline: none;
+}
+
+*:focus-visible {
+  outline: 2px solid $color-primary;
+  outline-offset: 2px;
+}
+
+body {
+  margin: 0;
+  font-family: "Manrope", -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: $color-background;
+  color: $color-text-primary;
+  line-height: 1.6;
+  font-size: $font-size-base;
+  
+
+  -webkit-overflow-scrolling: touch;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+
+.app {
+  min-height: 100vh;
+  background-color: $color-background;
+
+  &__container {
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: $spacing-xxl $spacing-lg;
+
+    @media (max-width: $tablet-max) {
+      padding: $spacing-xl $spacing-md;
+    }
+
+    @media (max-width: $mobile) {
+      padding: $spacing-lg $spacing-md;
+    }
+
+    @media (max-width: 480px) {
+      padding: $spacing-md $spacing-sm;
+    }
+  }
+
+  &__content {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 20px;
+    align-items: start;
+    margin-bottom: $spacing-xxxl;
+
+    @media (max-width: $tablet-max) {
+        grid-template-columns: 1fr auto;
+        gap: 20px;
+        margin-bottom: $spacing-xxl * 1.5;
+    }
+
+    @media (max-width: $mobile) {
+        grid-template-columns: 1fr;
+        gap: $spacing-xl;
+      margin-bottom: $spacing-xxl;
+    }
+  }
+}
+
+// Utility classes
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

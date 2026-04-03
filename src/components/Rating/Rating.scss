@@ -1,0 +1,21 @@
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  &__source {
+    font-size: 14px;
+    font-weight: 600;
+    color: #ffffff;
+    min-width: 60px;
+  }
+
+  &__value {
+    font-size: 14px;
+    font-weight: 500;
+    color: #ffffff;
+    margin-left: 4px;
+    margin-bottom: 4px;
+    line-height: 150%;
+  }
+}

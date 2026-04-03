@@ -1,0 +1,180 @@
+@use '../../styles/variables.scss' as *;
+
+.info-panel {
+  background-color: #1A1A1A;
+  padding: 40px;
+  border-radius: 12px;
+  border: 1px solid #262626;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+
+  @media (max-width: $mobile) {
+    max-width: 100%;
+  }
+
+  &__section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  &__label {
+    display: flex;
+    align-items: center;
+    gap: 4.5px;
+    span{
+        font-size: 16px;
+        font-weight: 500;
+        color: #999999;
+        line-height: 150%;
+    }
+  }
+
+  &__icon {
+    width: 20px;
+    height: 20px;
+    fill: currentColor;
+  }
+
+  &__value {
+    font-size: 16px;
+    color: #ffffff;
+    font-weight: 500;
+  }
+
+  &__languages {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    max-height: 120px;
+    overflow-y: auto;
+    
+    @media (max-width: $mobile) {
+      gap: 8px;
+      max-height: 80px;
+    }
+  }
+
+  &__language {
+    padding: 8px 16px;
+    background-color: #141414;
+    border: 1px solid #262626;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #ffffff;
+    white-space: nowrap;
+
+    max-width: 120px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    
+    @media (max-width: $mobile) {
+      padding: 6px 12px;
+      font-size: 13px;
+      max-width: 100px;
+    }
+  }
+
+  &__ratings {
+    display: flex;
+    gap: 16px;
+    .rating{
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+        background-color: #141414;
+        border: 1px solid #262626;
+        border-radius: 6px;
+        padding: 16px;
+        align-items: start;
+        &__content{
+            display: flex;
+            align-items: center;
+        }
+    }
+  }
+
+  &__genres {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    max-height: 120px;
+    overflow-y: auto;
+    
+    @media (max-width: $mobile) {
+      gap: 8px;
+      max-height: 80px;
+    }
+  }
+
+  &__genre {
+    padding: 8px 16px;
+    background-color: #141414;
+    border: 1px solid #262626;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #ffffff;
+    white-space: nowrap;
+
+    max-width: 150px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    
+    @media (max-width: $mobile) {
+      padding: 6px 12px;
+      font-size: 13px;
+      max-width: 120px;
+    }
+  }
+
+  &__person {
+    display: flex;
+    align-items: center;
+    padding: 12px;
+    background-color: #141414;
+    border: 1px solid #262626;
+    border-radius: 8px;
+    gap: 16px;
+  }
+
+  &__avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 6px;
+    overflow: hidden;
+    background-color: #262626;
+    flex-shrink: 0;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+
+      display: block;
+    }
+  }
+
+  &__person-info {
+    display: flex;
+    flex-direction: column;
+
+  }
+
+  &__person-name {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 150%;
+    color: #ffffff;
+  }
+
+  &__person-from {
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 150%;
+    color: #999999;
+  }
+}
